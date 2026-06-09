@@ -11,7 +11,6 @@ Home Assistant apps maintained for the Wise homelab.
 
 Add this repository to Home Assistant:
 
-`https://github.com/swise01/home-assistant-addons`
+`https://github.com/swise01/HA-NWR-SDR`
 
 Runtime credentials and application data are not stored in this repository.
-

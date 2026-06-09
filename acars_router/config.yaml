@@ -2,7 +2,7 @@ name: ACARS Router
 version: "0.1.1"
 slug: acars_router
 description: Routes VDLM2 messages from the NUT Pi to ACARS Hub and Airframes
-url: "https://github.com/swise01/home-assistant-addons/tree/main/acars_router"
+url: "https://github.com/swise01/HA-NWR-SDR/tree/main/acars_router"
 arch:
   - amd64
 startup: services
