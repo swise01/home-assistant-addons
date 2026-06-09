@@ -2,7 +2,7 @@ name: Pacefinder
 version: "0.1.0"
 slug: pacefinder
 description: Local Pacefinder Forza telemetry recorder and web dashboard
-url: https://github.com/swise01/HA-NWR-SDR/tree/main/pacefinder
+url: https://github.com/swise01/home-assistant-addons/tree/main/pacefinder
 arch:
   - amd64
 startup: services

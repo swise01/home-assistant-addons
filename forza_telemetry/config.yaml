@@ -2,7 +2,7 @@ name: Forza Telemetry
 version: "0.1.0"
 slug: forza_telemetry
 description: Forza Horizon UDP telemetry bridge with MQTT sensors and live dashboard
-url: https://github.com/swise01/HA-NWR-SDR/tree/main/forza_telemetry
+url: https://github.com/swise01/home-assistant-addons/tree/main/forza_telemetry
 arch:
   - amd64
 startup: services

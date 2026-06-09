@@ -2,7 +2,7 @@ name: ACARS Hub
 version: "0.1.1"
 slug: acarshub
 description: Local ACARS Hub dashboard for VDL2 messages received by the NUT Pi
-url: "https://github.com/swise01/HA-NWR-SDR/tree/main/acarshub"
+url: "https://github.com/swise01/home-assistant-addons/tree/main/acarshub"
 arch:
   - amd64
 startup: services
